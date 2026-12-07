@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+bestsellers/avg_rating_by_genre.csv
+bestsellers/bestseller_charts.png
+bestsellers/bestsellers_clean.csv
+bestsellers/top_authors.csv
